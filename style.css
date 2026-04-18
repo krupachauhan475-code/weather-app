@@ -1,0 +1,22 @@
+body{
+    font-family: Arial;
+    text-align:center;
+    background:skyblue;
+}
+
+input{
+    padding:8px;
+    margin:10px;
+}
+
+button{
+    padding:8px;
+    background:blue;
+    color:white;
+    border:none;
+}
+
+#weather{
+    margin-top:20px;
+    font-size:20px;
+}
